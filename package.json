@@ -1,0 +1,32 @@
+{
+  "name": "window-centering-gnome",
+  "version": "3.0.0",
+  "description": "GNOME Shell extension to center windows and set their size to a percentage of the screen resolution",
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "build:watch": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -f extension.js prefs.js",
+    "dev": "npm run clean && npm run build"
+  },
+  "devDependencies": {
+    "@girs/adw-1": "^1.9.0-4.0.0-beta.38",
+    "@girs/gjs": "^4.0.0-beta.38",
+    "@girs/gnome-shell": "^49.1.0",
+    "@girs/gtk-4.0": "^4.20.1-4.0.0-beta.38",
+    "@girs/meta-15": "^15.0.0-4.0.0-beta.38",
+    "@girs/shell-15": "^15.0.0-4.0.0-beta.38",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.2"
+  },
+  "keywords": [
+    "gnome",
+    "gnome-shell",
+    "extension",
+    "window",
+    "centering",
+    "typescript"
+  ],
+  "license": "GPL-3.0-or-later"
+}

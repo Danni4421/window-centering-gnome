@@ -1,0 +1,9 @@
+{
+  "uuid": "window-centering@Danni4421",
+  "name": "Window Centering",
+  "description": "Center windows on screen and resize them to a percentage of the screen resolution using a customizable keyboard shortcut.",
+  "shell-version": ["45", "46", "47", "48"],
+  "url": "https://github.com/Danni4421/window-centering-gnome",
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.window-centering"
+}

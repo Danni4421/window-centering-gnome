@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (keep extension.js and prefs.js for distribution)
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Lock files (optional - can be excluded if not committing)
+# package-lock.json
